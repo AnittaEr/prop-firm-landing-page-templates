@@ -1,8 +1,8 @@
 {
-  "name": "prop-firm-landing-page-templates",
+  "name": "proptradenyc-landing",
   "version": "1.0.0",
   "private": true,
-  "description": "Free, open-source prop firm landing page templates: 10 React + Tailwind CSS designs for prop trading firms, with challenge pricing, rules tables and FAQ built from one config file.",
+  "description": "PropTradeNYC landing site — Onyx Light storefront from the PropSim prop firm templates, branded for New York prop trading.",
   "keywords": [
     "prop firm",
     "prop firm website",
@@ -10,11 +10,11 @@
     "prop trading",
     "funded trader",
     "trading challenge",
-    "landing page template",
+    "PropTradeNYC",
     "react",
     "tailwindcss"
   ],
-  "homepage": "https://propsim-enterprise.github.io/prop-firm-landing-page-templates/",
+  "homepage": "https://proptradenyc.com/",
   "license": "MIT",
   "type": "module",
   "scripts": {
