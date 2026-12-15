@@ -1,4 +1,4 @@
-import { readdirSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { sep } from "node:path";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
@@ -11,9 +11,16 @@ const pages = Object.fromEntries(
     .map((file) => [file.slice(0, -"/index.html".length), `templates/${file}`]),
 );
 
+// Branded home auth pages (Onyx Light) live next to the root landing.
+const brandedAuth = Object.fromEntries(
+  ["signup", "signin"]
+    .filter((dir) => existsSync(`${dir}/index.html`))
+    .map((dir) => [dir, `${dir}/index.html`]),
+);
+
 export default defineConfig({
   // Relative asset paths, so the build works on GitHub Pages, Netlify or any folder.
   base: "./",
   plugins: [react()],
-  build: { rollupOptions: { input: { index: "index.html", ...pages } } },
+  build: { rollupOptions: { input: { index: "index.html", ...brandedAuth, ...pages } } },
 });

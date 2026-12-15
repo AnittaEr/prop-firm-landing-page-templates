@@ -14,13 +14,13 @@ import type { PublicFirm, PublicPhase, PublicProduct, StorefrontConfig } from ".
  * true: shows the demo bar and explains each button instead of following it.
  * Set to false before you put the site live.
  */
-export const DEMO_MODE = true;
+export const DEMO_MODE = false;
 
 /* ── 2. Your firm ─────────────────────────────────────────────────────── */
 
 export const FIRM: PublicFirm = {
-  name: "Your Firm",
-  slug: "your-firm",
+  name: "PropTradeNYC",
+  slug: "proptradenyc",
   branding: {
     // Put your logo in /public and point to it. Without one, the name is shown.
     // logoUrl: "/logo.svg",        // used on both dark and light templates
@@ -28,9 +28,10 @@ export const FIRM: PublicFirm = {
     // logoUrlLight: "/logo-dark.svg",
     logoHeight: 28,
     socialLinks: {
-      // twitter: "https://x.com/yourfirm",
-      // discord: "https://discord.gg/yourfirm",
-      // telegram, instagram, youtube, tiktok, linkedin, website are supported too.
+      website: "https://proptradenyc.com",
+      // twitter: "https://x.com/proptradenyc",
+      // discord: "https://discord.gg/proptradenyc",
+      // telegram, instagram, youtube, tiktok, linkedin are supported too.
     },
     // Footer links. Each enabled page links to LINKS.legal[slug] below.
     legalPages: {
@@ -40,9 +41,7 @@ export const FIRM: PublicFirm = {
       "refund-policy": { enabled: true, title: "Refund Policy" },
     },
   },
-  // SAMPLE NUMBERS. Replace them with your real figures, or delete `stats`
-  // to hide the stats section. Never publish numbers you can't back up.
-  stats: { totalTraders: 12_480, totalAccounts: 18_930, totalPayouts: 2_150_000 },
+  // Stats stay hidden until PropTradeNYC has figures it can stand behind.
 };
 
 /* ── 3. Your challenges ───────────────────────────────────────────────── */
@@ -132,16 +131,37 @@ export const PRODUCTS: PublicProduct[] = [
  */
 export const STOREFRONT: StorefrontConfig = {
   version: 1,
-  templateId: null,
+  templateId: "onyx-light",
   sections: { stats: true, howItWorks: true, rules: true, faq: true, testimonials: true },
   content: {
-    hero: { eyebrow: "", title: "", description: "", primaryCta: "", secondaryCta: "" },
-    about: { heading: "", body: "" },
+    hero: {
+      eyebrow: "New York prop trading",
+      title: "Trade our capital. Keep up to 90% of the profit.",
+      description:
+        "PropTradeNYC funds disciplined traders with clear evaluations, published risk rules, and funded accounts up to $200K — built for the pace of New York markets.",
+      primaryCta: "Choose your account",
+      secondaryCta: "Sign in",
+    },
+    about: {
+      heading: "A prop firm with a New York standard",
+      body: "PropTradeNYC is building a straightforward path from challenge to funded account: transparent pricing, phase-by-phase rules, and payouts you can plan around. No hype — just a clean evaluation and capital for traders who follow the book.",
+    },
     announcement: "",
     faq: [
       {
         question: "Which platforms can I trade on?",
-        answer: "Edit this answer in site/config.ts: list the trading platforms your firm offers.",
+        answer:
+          "PropTradeNYC platform access will be listed here before launch. Expect mainstream futures and FX platforms common to NYC prop desks — edit this answer once the stack is final.",
+      },
+      {
+        question: "Is PropTradeNYC based in New York?",
+        answer:
+          "Yes. PropTradeNYC is built around a New York trading identity: clear rules, serious risk limits, and a storefront traders can trust. Visit https://proptradenyc.com for the latest program details.",
+      },
+      {
+        question: "How do payouts work?",
+        answer:
+          "On a funded account you keep the profit split for that program (up to 90% on 1-Step). Payout schedules and methods will be published in the trader dashboard and legal pages before go-live.",
       },
     ],
     // Real testimonials only, with permission. The section stays hidden while this is empty.
@@ -158,9 +178,9 @@ export const STOREFRONT: StorefrontConfig = {
  * password, country, terms and product (the challenge picked on the landing page).
  */
 export const AUTH = {
-  signupAction: "https://your-backend.example.com/signup",
-  signinAction: "https://your-backend.example.com/signin",
-  forgotPasswordUrl: "https://your-backend.example.com/forgot-password",
+  signupAction: "https://proptradenyc.com/signup",
+  signinAction: "https://proptradenyc.com/signin",
+  forgotPasswordUrl: "https://proptradenyc.com/forgot-password",
 };
 
 /* ── 6. Where the buttons go ──────────────────────────────────────────── */
